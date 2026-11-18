@@ -10,7 +10,8 @@ use UploadBase;
  */
 class NSFileRepoHelper {
 	/** @var string */
-	protected $pathRegEx = '#\\/(thumb\\/|archive\\/|deleted\\/)?(\d*?)?\\/[a-f0-9]{1}\\/[a-f0-9]{2}\\/(.*?)$#';
+	protected $pathRegEx = '#\\/(thumb\\/|archive\\/|deleted\\/)?'
+		. '(?|(?:(\d+)\\/)?[a-f0-9]\\/[a-f0-9]{2}|(\d+))\\/(.*?)$#';
 
 	/**
 	 * Returns a Title object that can be used to check permissions against. ATTENTION: It will _not_ return a
@@ -18,6 +19,7 @@ class NSFileRepoHelper {
 	 * Examples for $path:
 	 * /thumb/1502/7/78/Some_File.png/300px-Some_File.png
 	 * /1502/7/78/Some_File.png
+	 * /1502/Some_File.png (when $wgHashedUploadDirectory is false)
 	 * @param string $path
 	 * @return null|Title
 	 */
