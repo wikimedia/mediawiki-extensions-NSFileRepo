@@ -29,6 +29,7 @@
 			]
 		},
 		"DrawioEditor": {
+			"LegalFilenameChars": [ ":" ],
 			"InspectorPluginModules": [
 				"ext.nsfilerepo.namespace.drawioeditor"
 			]
