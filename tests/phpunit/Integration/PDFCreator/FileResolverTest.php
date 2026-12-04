@@ -95,7 +95,7 @@ class FileResolverTest extends TestCase {
 	 *
 	 * @return array[]
 	 */
-	public function provideFileSrcData(): array {
+	public static function provideFileSrcData(): array {
 		return [
 			'simple file with namespace path' => [
 				'srcUrl' => 'https://example.com/images/2023/a/bc/Example.png',
