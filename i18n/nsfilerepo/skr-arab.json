@@ -1,11 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"nsfilerepo-desc": "چاڑھیاں فائلاں کوں ناں اسپیس بنیاد تے خاصیتاں ݙیوو",
+	"nsfilerepo-upload-target": "ناں اسپیس وچ نشانہ فائل ناں",
+	"nsfilerepo-nsmain": "(مکھ)",
+	"nsfilerepo-reupload-namespaceselector-disabled-helptext": "ایہ خانہ فائل دوبارہ چاڑھݨ ویلے بدلایا نئیں ونڄ سڳدا",
+	"nsfilerepo-move-file-namespace-action-label": "فائل ناں اسپیس مقرر کرو",
+	"nsfilerepo-move-file-namespace-dialog-title": "فائل ناں اسپیس مقرر کرو",
 	"nsfilerepo-move-file-namespace-dialog-button-done": "تھی ڳیا",
 	"nsfilerepo-move-file-namespace-dialog-button-cancel": "منسوخ",
 	"nsfilerepo-move-file-namespace-dialog-namespaceselector-label": "ناں جاہ",
+	"nsfilerepo-upload-file-namespace-namespaceselector-label": "ناں اسپیس",
 	"nsfilerepo-enhanced-filelist-grid-namespace-title": "ناں جاہ"
 }
